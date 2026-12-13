@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?scene=title" },
+  { "name": "2-mid-battle.jpg", "query": "?scene=mid" },
+  { "name": "3-attack-preview.jpg", "query": "?scene=attack" },
+  { "name": "4-victory.jpg", "query": "?scene=victory" }
+]
